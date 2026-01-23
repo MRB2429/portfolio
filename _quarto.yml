@@ -13,6 +13,10 @@ website:
       - about.qmd
       - icon: github
         href: https://github.com/
+      - icon: file-person
+        href: MaxBuettenbackCV.pdf
+      - icon: envelope
+        href: MaxBuettenbackCL.pdf   
       - icon: twitter
         href: https://twitter.com
 format:
